@@ -2,7 +2,7 @@
 
 Work safely in legacy codebases. Use when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Covers map entry points, data flows and who depends on what before changing; characterisation tests around the area you must touch; strangle fig; document surprises as you find them for the next person. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/legacy-code
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -46,7 +44,7 @@ Use legacy-code when inheriting old systems, fixing bugs in feared code, or plan
 
 **Who:** Anyone doing this work with an AI agent, especially when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 10 method steps below in order, starting with: Map entry points, data flows and who depends on what before changing. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 5 method steps below in order, starting with: Map entry points, data flows and who depends on what before changing. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -67,21 +65,21 @@ Read it top to bottom. Each box in legacy code must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are inheriting old systems, fixing bugs in feared code, or planning modernisation without a rewrite fantasy. A careful run:
 
-1. Map entry points, data flows and who depends on what before changing.
-2. Characterisation tests around the area you must touch.
-3. Strangle fig: new capability beside old, migrate traffic gradually.
-4. Document surprises as you find them for the next person.
-5. Budget modernisation as risk reduction with measurable payoff.
+1. Map entry points, data flows and who depends on what before changing.. Evidence noted before moving on.
+2. Characterisation tests around the area you must touch.. Evidence noted before moving on.
+3. Strangle fig: new capability beside old, migrate traffic gradually.. Evidence noted before moving on.
+4. Document surprises as you find them for the next person.. Evidence noted before moving on.
+5. Budget modernisation as risk reduction with measurable payoff.. Evidence noted before moving on.
 
-The output is the legacy code result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the legacy-code result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Rewrites underestimate hidden behaviour every time.
-- The original authors had constraints you cannot see.
-- Teach the reflex: map, characterise, strangle gradually.
+- Ignoring this rule: rewrites underestimate hidden behaviour every time.
+- Ignoring this rule: the original authors had constraints you cannot see.
+- Ignoring this rule: teach the reflex: map, characterise, strangle gradually.
 
 ## Finish checklist
 
@@ -98,13 +96,13 @@ The output is the legacy code result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 10. Skipping one is a named decision, not a shortcut.
+- Method steps: 5. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 13. Description length: 562 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 561 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for legacy code: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -129,9 +127,9 @@ You get at the end: the legacy code work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Rewrites underestimate hidden behaviour every time.
-- The original authors had constraints you cannot see.
-- Teach the reflex: map, characterise, strangle gradually.
+- Rushing past step 1 (map entry points, data flows and who depends on what before changing.) because the output already looks finished.
+- Rushing past step 2 (characterisation tests around the area you must touch.) because the output already looks finished.
+- Rushing past step 3 (strangle fig: new capability beside old, migrate traffic gradually.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -149,10 +147,6 @@ Stop before the damage spreads. For legacy-code, first protect what cannot be re
 
 Pair legacy-code with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
